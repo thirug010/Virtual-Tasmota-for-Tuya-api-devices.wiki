@@ -18,5 +18,6 @@
 
 9. Alternatively new device can be added to the "Tuya-Api-Tasmota.rs" directly using the JSON schema, refer tuya-api-template.js file for schema 
 
+10. This code feature is not fully tested, feel free to post the comments or feedback 
  
 

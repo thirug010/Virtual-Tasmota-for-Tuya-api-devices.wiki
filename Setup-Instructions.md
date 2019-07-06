@@ -2,7 +2,7 @@
 
 1. Please follow this instructions to get device ID and local Key [tuyapi- Device ID and Local Key ](https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md)
 
-2. clone/download the code from github, extract and navigate the folder 
+2. clone/download the code from [github](https://github.com/thirug010/Virtual-Tasmota-for-Tuya-api-devices) https://github.com/thirug010/Virtual-Tasmota-for-Tuya-api-devices, extract and navigate the folder 
 
 3. Install nodemon _(required to update the newly added device without restarting the app)_  **> "npm install nodemon"**
 

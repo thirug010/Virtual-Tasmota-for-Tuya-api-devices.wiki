@@ -16,8 +16,12 @@
 
 8. Open browser and navigate to 127.0.0.1:8082 or localhost:8082 and add new device 
 
-9. Alternatively new device can be added to the "Tuya-Api-Tasmota.rs" directly using the JSON schema, refer tuya-api-template.js file for schema 
+9. Alternatively new device can be added to though **CLI**. run the CLI-App using the following command **"node tuya_api_mqtt_cli.js"**
 
-10. This code feature is not fully tested, feel free to post the comments or feedback 
- 
+10. If you runinng the main app(tuya_api_mqtt) using nodemon then the new device will be active automatically else restart the main node app to refresh the newly added device.
+
+11. This code feature is not fully tested, feel free to post the comments or feedback 
+
+
+ ![](https://github.com/thirug010/Virtual-Tasmota-for-Tuya-api-devices/blob/master/virtual-tasmota-cli.png)
 

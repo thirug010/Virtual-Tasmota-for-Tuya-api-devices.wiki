@@ -20,7 +20,7 @@
 
 10. If you runinng the main app(tuya_api_mqtt) using nodemon then the new device will be active automatically else restart the main node app to refresh the newly added device.
 
-11. This code feature is not fully tested, feel free to post the comments or feedback 
+11. This code feature is not fully tested for all devices, feel free to post the comments or feedback 
 
 
  ![](https://github.com/thirug010/Virtual-Tasmota-for-Tuya-api-devices/blob/master/virtual-tasmota-cli.png)

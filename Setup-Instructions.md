@@ -8,8 +8,12 @@
 
 4. Install all dependencies libs **> "npm install"** 
 
-5. Update the **MQttserver** information in the "Utility.js" `Utility.MqTTServer = 'mqtt://xxx.xxx.x.xx:1883'`
-
+5. Update the following **MQttserver** information in the "Utility.js" 
+   * Utility.mqttServer = 'mqtt://xxx.xxx.x.xxx:yyyy'; // MQtt server ip and port
+   * Utility.mqttUsername = 'xxxxxx'; // MQtt server username 
+   * Utility.mqttPassword = 'xxxxx'; // MQtt server username 
+   * Utility.mqttUseSequreLogin = true; // set false to use mqtt awith username and password 
+   * Utility.mqttClientId = 'vir_tasmota_001'; // Mqtt client name
 6. Update the web(**8082**) and cdn(**2362**) port in "tuya_api_mqtt.js", if the port is in use `var appPort = 8082;var cdnPort = 2362;`
 
 7. Run the app using **> "nodemon --ext rs tuya_api_mqtt.js"**
